@@ -8,9 +8,9 @@
  * Plugin Name: Elespare - Ultimate Blog Addons for Elementor
  * Description: Easy Post Grids, Sliders, Templates, Header/Footer Builder, and Starter Site Imports
  * Plugin URI:  https://afthemes.com/plugins/elespare/
- * Version:     4.2.3
- * Elementor tested up to:  4.3.6
- * Elementor Pro tested up to:  4.3.6
+ * Version:     4.2.4
+ * Elementor tested up to:  4.4.3
+ * Elementor Pro tested up to:  4.4.3
  * Author:      Elespare
  * Author URI:  https://afthemes.com/plugins/elespare/
  * Text Domain: elespare
