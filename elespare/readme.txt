@@ -1,12 +1,12 @@
 ﻿=== EleSpare - Elementor News, Magazine & Blog Addons with Post Grid ===
 Author URI: https://afthemes.com/
-Plugin URI: https://afthemes.com/plugins/elespare/
+Plugin URI: https://elespare.org/
 Contributors: elespare, afthemes
 Tags: elementor, post carousel, post grid, header footer builder, news ticker
-Donate link: https://afthemes.com/all-themes-plan/
+Donate link: https://elespare.org/
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.2.4
+Stable tag: 4.2.5
 License: GPLv3 or later
 License URI: https://opensource.org/licenses/GPL-3.0 GPL-3.0-only
 
@@ -15,10 +15,10 @@ Lightweight Elementor addon for news, blog & magazine sites with post grids, sli
 == Description ==
 
 ## Easy Post Grids, Sliders, Templates, Header/Footer Builder, and Starter Site Imports
-Transform your website effortlessly with [EleSpare](https://afthemes.com/plugins/elespare/): Craft impressive [Blog](https://afthemes.com/plugins/elespare/fashion/), [News](https://demos.afthemes.com/covernews/elenews/), or [Magazine](https://demos.afthemes.com/covernews/elenews/home-3/) sites using Elementor. No coding skills needed, just [one-click import](https://www.youtube.com/watch?v=8Jq53Pywmk0) for highly customizable templates. Showcase your posts in various stunning formats – [banners, grids, lists, carousels, sliders, tickers, and more](https://afthemes.com/plugins/elespare/layout-page/) – for FREE!
+Transform your website effortlessly with [EleSpare](https://elespare.org/): Craft impressive [Blog](https://afthemes.com/plugins/elespare/fashion/), [News](https://demos.afthemes.com/covernews/elenews/), or [Magazine](https://demos.afthemes.com/covernews/elenews/home-3/) sites using Elementor. No coding skills needed, just [one-click import](https://www.youtube.com/watch?v=8Jq53Pywmk0) for highly customizable templates. Showcase your posts in various stunning formats – [banners, grids, lists, carousels, sliders, tickers, and more](https://afthemes.com/plugins/elespare/layout-page/) – for FREE!
 [youtube https://www.youtube.com/watch?v=8Jq53Pywmk0]
 
-[Try Demo](https://tastewp.com/new/?pre-installed-plugin-slug=elespare) | [Explore More](https://afthemes.com/plugins/elespare/) | [Free Themes](https://afthemes.com/free-wordpress-theme) | [All Demos](https://afthemes.com/plugins/elespare/all-demos/) | [Templates](https://afthemes.com/plugins/elespare/layout-page/) | [Docs](https://afthemes.com/plugins/elespare/elespare-docs/) | [Support](https://afthemes.com/supports/) | [Upgrade to Pro](https://afthemes.com/all-themes-plan)
+[Try Demo](https://tastewp.com/new/?pre-installed-plugin-slug=elespare) | [Explore More](https://elespare.org/) | [Free Themes](https://afthemes.com/free-wordpress-theme) | [All Demos](https://afthemes.com/plugins/elespare/all-demos/) | [Templates](https://afthemes.com/plugins/elespare/layout-page/) | [Docs](https://afthemes.com/plugins/elespare/elespare-docs/) | [Support](https://afthemes.com/supports/) | [Upgrade to Pro](https://afthemes.com/all-themes-plan)
 
 ---
 
@@ -124,7 +124,7 @@ EleSpare includes 35+ carefully crafted Elementor widgets offering complete desi
 == Frequently Asked Questions ==
 
 **Is EleSpare a free Elementor addon?**
-Yes, EleSpare is a free Elementor plugin designed specifically for building professional news websites, online magazines, and content-rich blogs. For advanced features and extra widgets, you can explore [EleSpare Pro](https://afthemes.com/plugins/elespare/).
+Yes, EleSpare is a free Elementor plugin designed specifically for building professional news websites, online magazines, and content-rich blogs. For advanced features and extra widgets, you can explore [EleSpare Pro](https://elespare.org/).
 
 **Do I need coding skills to use EleSpare?**
 No, you do not need any coding knowledge. EleSpare is built for non-coders and integrates smoothly with Elementor's drag-and-drop interface.
@@ -148,7 +148,7 @@ Yes, EleSpare is GPL-licensed, allowing you to use it freely on your personal pr
 No. EleSpare is built with lightweight, clean code and optimized for high performance, ensuring your website speed and Core Web Vitals remain unaffected.
 
 **Where can I preview EleSpare live demos?**
-You can explore all starter sites, templates, and live demos directly on the [EleSpare Website](https://afthemes.com/plugins/elespare/).
+You can explore all starter sites, templates, and live demos directly on the [EleSpare Website](https://elespare.org/).
 
 ---
 

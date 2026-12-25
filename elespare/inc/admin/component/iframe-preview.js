@@ -21,7 +21,7 @@
                   <a href="">
                     <img src="${ELELibrary.logo}" alt=""?>
                   </a>
-                  <a class="elespare-theme-title" href="https://elespare.com" target="_blank">${name}</a>
+                  <a class="elespare-theme-title" href="https://elespare.org" target="_blank">${name}</a>
                 </div>
                 <div class="responsive-view">
                   <span class="active desktop"><i class="dashicons dashicons-desktop"></i></span>
