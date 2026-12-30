@@ -6,7 +6,7 @@ Tags: elementor, post carousel, post grid, header footer builder, news ticker
 Donate link: https://elespare.org/
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.2.5
+Stable tag: 4.2.6
 License: GPLv3 or later
 License URI: https://opensource.org/licenses/GPL-3.0 GPL-3.0-only
 
